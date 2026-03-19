@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "For page transitions and smooth micro-interactions"
+  "clsx": "For conditional class merging in UI components"
+  "tailwind-merge": "For conflict resolution in tailwind classes"
+  "lucide-react": "For beautiful consistent iconography"
+  "date-fns": "For formatting dates in admin and order views"
+
+images:
+  - path: "artifacts/web/public/images/hero-bg.png"
+    description: "Abstract modern dark technology background with glowing neon cyan and purple geometric mesh lines and subtle digital particles, very premium and sleek"
+    aspect_ratio: "16:9"
+  - path: "artifacts/web/public/images/logo.png"
+    description: "Minimalist modern digital key logo in glowing neon cyan on a solid dark background"
+    aspect_ratio: "1:1"
+
+notes:
+  - Using generated hooks from @workspace/api-client-react
+  - Implementing custom styled UI components to ensure exact match with the required dark tech aesthetic
